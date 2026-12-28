@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:18+05:30",
+ "updated": "2026-12-28T11:36+05:30",
  "categories": [
   "RTL Design",
   "Design Verification",
@@ -96,6 +96,106 @@
    "url": "https://to.indeed.com/aaq4rxz7dbt8",
    "category": "RTL Design",
    "added": "2026-12-27",
+   "source": "Indeed"
+  },
+  {
+   "title": "Silicon Design Verification Engineer",
+   "company": "Intel Corporation",
+   "location": "Bengaluru",
+   "posted": "2026-11-18",
+   "url": "https://to.indeed.com/aarcnnprsqk6",
+   "category": "Design Verification",
+   "added": "2026-12-26",
+   "source": "Indeed"
+  },
+  {
+   "title": "Low Power RTL Design Engineer",
+   "company": "UST",
+   "location": "Bengaluru",
+   "posted": "2026-12-23",
+   "url": "https://to.indeed.com/aanj8br6hhcc",
+   "category": "RTL Design",
+   "added": "2026-12-25",
+   "source": "Indeed"
+  },
+  {
+   "title": "SoC RTL Design and Implementation Engineer",
+   "company": "Broadcom",
+   "location": "Electronic City, Bengaluru",
+   "posted": "2026-11-22",
+   "url": "https://to.indeed.com/aaqzkhkxhkrn",
+   "category": "SoC Integration",
+   "added": "2026-12-25",
+   "source": "Indeed"
+  },
+  {
+   "title": "SoC Design Verification Engineer",
+   "company": "Intel Corporation",
+   "location": "Bengaluru",
+   "posted": "2026-10-12",
+   "url": "https://to.indeed.com/aawl86gfq7wh",
+   "category": "Design Verification",
+   "added": "2026-12-24",
+   "source": "Indeed"
+  },
+  {
+   "title": "ASIC Verification Engineer",
+   "company": "Broadcom",
+   "location": "Electronic City, Bengaluru",
+   "posted": "2026-12-22",
+   "url": "https://to.indeed.com/aaw9ftlgbl2w",
+   "category": "Design Verification",
+   "added": "2026-12-23",
+   "source": "Indeed"
+  },
+  {
+   "title": "Design Verification Engineer",
+   "company": "Intel Corporation",
+   "location": "Bengaluru",
+   "posted": "2026-12-13",
+   "url": "https://to.indeed.com/aafjglrzymzj",
+   "category": "Design Verification",
+   "added": "2026-12-22",
+   "source": "Indeed"
+  },
+  {
+   "title": "RTL Design (SOC) Engineer",
+   "company": "Qualcomm",
+   "location": "Bengaluru",
+   "posted": "2026-12-08",
+   "url": "https://to.indeed.com/aad6q7fgbg7v",
+   "category": "RTL Design",
+   "added": "2026-12-22",
+   "source": "Indeed"
+  },
+  {
+   "title": "CPU Verification Engineer",
+   "company": "Intel Corporation",
+   "location": "Bengaluru",
+   "posted": "2026-11-17",
+   "url": "https://to.indeed.com/aafq8pq4ls4m",
+   "category": "Functional Verification",
+   "added": "2026-12-22",
+   "source": "Indeed"
+  },
+  {
+   "title": "SoC Verification Engineer - Design for Debug/Design For Test",
+   "company": "Intel Corporation",
+   "location": "Bengaluru",
+   "posted": "2026-11-12",
+   "url": "https://to.indeed.com/aaj6mnstqnvp",
+   "category": "SoC Integration",
+   "added": "2026-12-22",
+   "source": "Indeed"
+  },
+  {
+   "title": "SOC Functional Validation Engineer",
+   "company": "Intel Corporation",
+   "location": "Bengaluru",
+   "posted": "2026-11-06",
+   "url": "https://to.indeed.com/aabpf7yp9pvl",
+   "category": "Functional Verification",
+   "added": "2026-12-22",
    "source": "Indeed"
   }
  ]

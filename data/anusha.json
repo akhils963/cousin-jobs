@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:35+05:30",
+ "updated": "2027-01-01T11:35+05:30",
  "categories": [
   "Accounting",
   "Tax",
@@ -12,6 +12,28 @@
   "Hyderabad"
  ],
  "jobs": [
+  {
+   "title": "Jr. Accountant",
+   "company": "SVP Medicare LLP",
+   "location": "Gachibowli, Hyderabad",
+   "posted": "2026-12-23",
+   "url": "https://to.indeed.com/aa8vcmbs426b",
+   "category": "Accounting",
+   "city": "Hyderabad",
+   "added": "2027-01-01",
+   "source": "Indeed"
+  },
+  {
+   "title": "Accounts Executive",
+   "company": "BodyCraft",
+   "location": "Bengaluru",
+   "posted": "2026-12-10",
+   "url": "https://to.indeed.com/aa8wjsgpdmwj",
+   "category": "Accounting",
+   "city": "Bengaluru",
+   "added": "2027-01-01",
+   "source": "Indeed"
+  },
   {
    "title": "HR Payroll Executive",
    "company": "CJ konsultants",

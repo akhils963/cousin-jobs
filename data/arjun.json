@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:35+05:30",
+ "updated": "2027-01-01T11:35+05:30",
  "categories": [
   "RTL Design",
   "Design Verification",
@@ -8,6 +8,16 @@
   "Front-End Design"
  ],
  "jobs": [
+  {
+   "title": "Design Verification Engineers",
+   "company": "Digicomm Semiconductor",
+   "location": "Bengaluru",
+   "posted": "2026-12-29",
+   "url": "https://to.indeed.com/aapm64v9wtpp",
+   "category": "Design Verification",
+   "added": "2027-01-01",
+   "source": "Indeed"
+  },
   {
    "title": "Design Verification Engineer",
    "company": "Veripoint Technologies",

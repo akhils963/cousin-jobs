@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:35+05:30",
+ "updated": "2027-01-02T11:36+05:30",
  "categories": [
   "Accounting",
   "Tax",
@@ -12,6 +12,50 @@
   "Hyderabad"
  ],
  "jobs": [
+  {
+   "title": "Accounts Executive-ROYAL ENFIELD",
+   "company": "Urban Locomote(Royal Enfield)",
+   "location": "Kakkanad, Kochi",
+   "posted": "2026-12-30",
+   "url": "https://to.indeed.com/aa99kyqw6748",
+   "category": "Accounting",
+   "city": "Kochi",
+   "added": "2027-01-02",
+   "source": "Indeed"
+  },
+  {
+   "title": "Intern | Income Tax Laws | Business Tax",
+   "company": "Deloitte",
+   "location": "Bengaluru",
+   "posted": "2026-12-19",
+   "url": "https://to.indeed.com/aa4bwbyk6sjv",
+   "category": "Tax",
+   "city": "Bengaluru",
+   "added": "2027-01-02",
+   "source": "Indeed"
+  },
+  {
+   "title": "Accounts Executive - Finance & Accounts",
+   "company": "Shine industries",
+   "location": "Jeedimetla, Hyderabad",
+   "posted": "2026-12-11",
+   "url": "https://to.indeed.com/aaz4xr8lbkbl",
+   "category": "Accounting",
+   "city": "Hyderabad",
+   "added": "2027-01-02",
+   "source": "Indeed"
+  },
+  {
+   "title": "Accounts Executive",
+   "company": "Navata Road Transport",
+   "location": "Vanastalipuram, Hyderabad",
+   "posted": "2026-12-05",
+   "url": "https://to.indeed.com/aasnbszm9jfz",
+   "category": "Accounting",
+   "city": "Hyderabad",
+   "added": "2027-01-02",
+   "source": "Indeed"
+  },
   {
    "title": "Jr. Accountant",
    "company": "SVP Medicare LLP",

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:35+05:30",
+ "updated": "2027-01-02T11:36+05:30",
  "categories": [
   "RTL Design",
   "Design Verification",
@@ -8,6 +8,16 @@
   "Front-End Design"
  ],
  "jobs": [
+  {
+   "title": "SoC Verification Engineer",
+   "company": "Truechip Solutions",
+   "location": "Bengaluru",
+   "posted": "2026-02-26",
+   "url": "https://to.indeed.com/aaf2mp2yk4ff",
+   "category": "Design Verification",
+   "added": "2027-01-02",
+   "source": "Indeed"
+  },
   {
    "title": "Design Verification Engineers",
    "company": "Digicomm Semiconductor",
